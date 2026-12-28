@@ -53,7 +53,7 @@ cd TSandCode
 
 ## 🧑‍💻 Автор
 
-**web-pentest** — [GitHub](https://github.com/web-pentest)  
+**DeviRER** — [GitHub](https://github.com/DeviRER)  
 🐙 Другие проекты: [DarkVPN](https://github.com/web-pentest/DarkVPN), [Arch-Neofetch](https://web-pentest.github.io/Arch-Neofetch/) и другие.
 
 ## ❄️ Зимняя атмосфера
